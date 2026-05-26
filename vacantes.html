@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consultar postulación · SBC Consultores</title>
+  <meta name="description" content="Consulte el estado de su postulación o las vacantes vinculadas a su perfil registrado en SBC Consultores." />
+  <meta name="theme-color" content="#0A1628" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { ink: { DEFAULT: '#0A1628', 2: '#0F1E36', 3: '#15294A' }, brand: { DEFAULT:'#2E5BFF', 50:'#EEF2FF', 500:'#2E5BFF', 600:'#1E4FE5', 700:'#1840BD' } },
+        fontFamily: { sans:['Inter','system-ui','sans-serif'], display:['"Inter Tight"','Inter','system-ui','sans-serif'] },
+        maxWidth: { '7xl': '76rem' },
+        boxShadow: { soft: '0 1px 2px rgba(15,23,42,0.04), 0 8px 24px -12px rgba(15,23,42,0.12)' },
+      }}
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body class="bg-white text-slate-800">
+
+<!-- HEADER -->
+<header data-site-header class="site-header is-scrolled fixed top-0 inset-x-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center" aria-label="SBC Consultores — Inicio">
+      <img src="assets/img/logo-lockup.png" alt="SBC Consultores" class="logo-mark" />
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+      <a href="index.html#nosotros" class="link-underline hover:text-white">Nosotros</a>
+      <a href="index.html#servicios" class="link-underline hover:text-white">Servicios</a>
+      <a href="index.html#casos" class="link-underline hover:text-white">Casos</a>
+      <a href="registro.html" class="link-underline hover:text-white">Postularme</a>
+    </nav>
+    <a href="index.html#contacto" class="hidden lg:inline-flex btn btn-primary text-sm py-2 px-4">Contactar</a>
+    <button data-menu-toggle aria-label="Abrir menú" class="lg:hidden p-2 -mr-2 text-white">
+      <svg data-menu-icon-open class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg data-menu-icon-close class="w-7 h-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav data-mobile-menu class="hidden lg:hidden bg-ink/95 backdrop-blur border-t border-white/10">
+    <div class="px-5 py-6 flex flex-col gap-1 text-slate-200">
+      <a href="index.html#nosotros" class="py-2.5">Nosotros</a>
+      <a href="index.html#servicios" class="py-2.5">Servicios</a>
+      <a href="index.html#casos" class="py-2.5">Casos</a>
+      <a href="registro.html" class="py-2.5">Postularme</a>
+      <a href="index.html#contacto" class="btn btn-primary mt-3 text-sm">Contactar</a>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO compact -->
+<section class="relative bg-ink text-white pt-28 pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
+  <div class="absolute inset-0 opacity-40 grid-overlay"></div>
+  <div class="absolute -bottom-32 left-1/2 -translate-x-1/2 w-[700px] h-[700px] rounded-full bg-brand-500/15 blur-[140px] pointer-events-none"></div>
+
+  <div class="relative max-w-2xl mx-auto px-5 lg:px-8 text-center">
+    <nav class="text-xs text-slate-400 mb-6" aria-label="Breadcrumb">
+      <a href="index.html" class="hover:text-white">Inicio</a>
+      <span class="mx-2">/</span>
+      <span class="text-slate-200">Consultar postulación</span>
+    </nav>
+
+    <h1 class="font-display text-3xl lg:text-5xl font-extrabold leading-tight">Consulte el estado de su postulación.</h1>
+    <p class="mt-4 text-slate-300 text-lg">Si ya se ha registrado, ingrese su número de documento para revisar sus vacantes vinculadas.</p>
+
+    <form method="POST" action="/secciones/vacantes_postulaciones.php" class="mt-10 bg-white rounded-2xl p-6 lg:p-8 text-left text-slate-800 shadow-2xl">
+      <label for="nro_documento" class="field-label">Número de documento</label>
+      <div class="flex flex-col sm:flex-row gap-3 mt-1">
+        <input id="nro_documento" name="nro_documento" type="text" required placeholder="Ej. 12345678" class="field flex-1" />
+        <button type="submit" class="btn btn-primary sm:w-auto">
+          Continuar
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+        </button>
+      </div>
+      <p class="mt-4 text-xs text-slate-500 flex items-start gap-2">
+        <svg class="w-4 h-4 mt-0.5 flex-shrink-0 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 11c0-2.21 1.79-4 4-4s4 1.79 4 4-1.79 4-4 4M5 21a7 7 0 1114 0H5z"/></svg>
+        Protegemos su información conforme a nuestra política de tratamiento confidencial de datos. Solo accederemos a la información necesaria para evaluar su postulación.
+      </p>
+    </form>
+
+    <p class="mt-8 text-sm text-slate-400">
+      ¿Aún no se ha registrado?
+      <a href="registro.html" class="text-white font-semibold link-underline">Cree su perfil</a>
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-ink text-slate-300 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-10 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+    <div class="flex items-center">
+      <img src="assets/img/logo-lockup.png" alt="SBC Consultores" class="logo-mark logo-mark-sm" />
+    </div>
+    <div class="text-slate-400">© <span data-year>2025</span> · Valencia, Carabobo · <a href="mailto:info@sbc.com.ve" class="hover:text-white">info@sbc.com.ve</a></div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

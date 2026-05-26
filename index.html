@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SBC Consultores — Gestión Humana y Consultoría Organizacional · Valencia, Venezuela</title>
+  <meta name="description" content="25 años transformando organizaciones. Reclutamiento, formación, desarrollo organizacional y seguridad laboral. Consultoría integral de talento humano en Valencia, Carabobo." />
+  <meta name="theme-color" content="#0A1628" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SBC Consultores — Impulsamos el talento humano" />
+  <meta property="og:description" content="25 años de experiencia en consultoría integral de gestión humana y desarrollo organizacional. Valencia, Venezuela." />
+  <meta property="og:url" content="https://sbc.com.ve/" />
+  <meta property="og:image" content="https://sbc.com.ve/sbc1.jpeg" />
+  <meta property="og:locale" content="es_VE" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SBC Consultores — Impulsamos el talento humano" />
+  <meta name="twitter:description" content="25 años de experiencia en consultoría integral de gestión humana y desarrollo organizacional." />
+  <meta name="twitter:image" content="https://sbc.com.ve/sbc1.jpeg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="apple-touch-icon" href="sbc1.jpeg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (CDN) + brand config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: { DEFAULT: '#0A1628', 2: '#0F1E36', 3: '#15294A' },
+            brand: { DEFAULT: '#2E5BFF', 50:'#EEF2FF', 100:'#DCE5FF', 500:'#2E5BFF', 600:'#1E4FE5', 700:'#1840BD' },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Inter Tight"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          maxWidth: { '7xl': '76rem' },
+          boxShadow: {
+            soft: '0 1px 2px rgba(15,23,42,0.04), 0 8px 24px -12px rgba(15,23,42,0.12)',
+          },
+        }
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/site.css" />
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SBC Consultores",
+    "alternateName": "SB Consultores Integrales",
+    "url": "https://sbc.com.ve/",
+    "logo": "https://sbc.com.ve/sbc1.jpeg",
+    "description": "Firma de consultoría integral en gestión humana y desarrollo organizacional con más de 25 años de trayectoria.",
+    "email": "info@sbc.com.ve",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Valencia",
+      "addressRegion": "Carabobo",
+      "addressCountry": "VE"
+    }
+  }
+  </script>
+</head>
+
+<body class="bg-white text-slate-800">
+
+<!-- ========== HEADER ========== -->
+<header data-site-header class="site-header fixed top-0 inset-x-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center group" aria-label="SBC Consultores — Inicio">
+      <img src="assets/img/logo-lockup.png" alt="SBC Consultores" class="logo-mark" />
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-200">
+      <a href="#nosotros" class="link-underline hover:text-white">Nosotros</a>
+      <a href="#servicios" class="link-underline hover:text-white">Servicios</a>
+      <a href="#proceso" class="link-underline hover:text-white">Proceso</a>
+      <a href="#casos" class="link-underline hover:text-white">Casos</a>
+      <a href="#recursos" class="link-underline hover:text-white">Recursos</a>
+      <a href="vacantes.html" class="link-underline hover:text-white">Vacantes</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="registro.html" class="btn btn-ghost text-sm py-2 px-4">Postularme</a>
+      <a href="#contacto" class="btn btn-primary text-sm py-2 px-4">Solicitar consultoría</a>
+    </div>
+
+    <button data-menu-toggle aria-label="Abrir menú" class="lg:hidden p-2 -mr-2 text-white">
+      <svg data-menu-icon-open class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg data-menu-icon-close class="w-7 h-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <nav data-mobile-menu class="hidden lg:hidden bg-ink/95 backdrop-blur border-t border-white/10">
+    <div class="px-5 py-6 flex flex-col gap-1 text-slate-200">
+      <a href="#nosotros" class="py-2.5">Nosotros</a>
+      <a href="#servicios" class="py-2.5">Servicios</a>
+      <a href="#proceso" class="py-2.5">Proceso</a>
+      <a href="#casos" class="py-2.5">Casos</a>
+      <a href="#recursos" class="py-2.5">Recursos</a>
+      <a href="vacantes.html" class="py-2.5">Vacantes</a>
+      <div class="grid grid-cols-2 gap-3 mt-4">
+        <a href="registro.html" class="btn btn-ghost text-sm">Postularme</a>
+        <a href="#contacto" class="btn btn-primary text-sm">Contactar</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="relative hero-bg text-white overflow-hidden">
+  <div class="grid-overlay"></div>
+  <div class="noise"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 pt-36 lg:pt-44 pb-24 lg:pb-32">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-medium text-slate-300 mb-6 reveal">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse"></span>
+          25 años transformando organizaciones en Venezuela
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl xl:text-[68px] leading-[1.05] font-extrabold tracking-tight reveal">
+          Impulsamos el<br/>
+          <span class="bg-clip-text text-transparent bg-gradient-to-r from-white via-white to-brand-500">talento humano</span><br/>
+          que mueve a las<br/>organizaciones.
+        </h1>
+
+        <p class="mt-6 text-lg lg:text-xl text-slate-300 max-w-xl leading-relaxed reveal">
+          Consultoría integral en gestión humana, desarrollo organizacional y seguridad laboral. Diseñamos soluciones a la medida de la cultura, estrategia y realidad operativa de cada empresa.
+        </p>
+
+        <div class="mt-9 flex flex-wrap items-center gap-4 reveal">
+          <a href="#contacto" class="btn btn-primary">
+            Solicitar consultoría
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+          </a>
+          <a href="#servicios" class="btn btn-ghost">Ver servicios</a>
+        </div>
+
+        <!-- mini stats -->
+        <div class="mt-14 grid grid-cols-3 gap-6 max-w-md reveal">
+          <div>
+            <div class="font-display text-3xl font-bold text-white">25+</div>
+            <div class="text-xs text-slate-400 mt-1 leading-tight">años de trayectoria</div>
+          </div>
+          <div>
+            <div class="font-display text-3xl font-bold text-white">6</div>
+            <div class="text-xs text-slate-400 mt-1 leading-tight">áreas de práctica</div>
+          </div>
+          <div>
+            <div class="font-display text-3xl font-bold text-white">100%</div>
+            <div class="text-xs text-slate-400 mt-1 leading-tight">soluciones a la medida</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative visual -->
+      <div class="lg:col-span-5 hidden lg:block reveal">
+        <div class="relative aspect-square max-w-md ml-auto">
+          <!-- Glow rings -->
+          <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-brand-500/20 to-transparent blur-2xl"></div>
+          <!-- Geometric hex composition -->
+          <svg viewBox="0 0 400 400" class="relative w-full h-full">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#2E5BFF" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#2E5BFF" stop-opacity="0.15"/>
+              </linearGradient>
+              <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/>
+              </linearGradient>
+            </defs>
+            <!-- Outer hex ring -->
+            <polygon points="200,30 350,115 350,285 200,370 50,285 50,115" fill="none" stroke="url(#g2)" stroke-width="1.5"/>
+            <polygon points="200,70 320,135 320,265 200,330 80,265 80,135" fill="none" stroke="url(#g2)" stroke-width="1"/>
+            <!-- Filled hex -->
+            <polygon points="200,110 290,160 290,240 200,290 110,240 110,160" fill="url(#g1)" opacity="0.25"/>
+            <!-- Central S in hex -->
+            <polygon points="200,140 265,175 265,225 200,260 135,225 135,175" fill="#0A1628" stroke="#2E5BFF" stroke-width="2"/>
+            <path d="M180 168 L228 168 L228 195 L180 195 L180 220 L228 220" fill="none" stroke="white" stroke-width="6" stroke-linecap="square"/>
+            <!-- Orbiting dots -->
+            <circle cx="350" cy="115" r="4" fill="#2E5BFF"/>
+            <circle cx="50" cy="285" r="3" fill="#ffffff" opacity="0.5"/>
+            <circle cx="200" cy="30" r="3" fill="#ffffff" opacity="0.7"/>
+            <!-- Faint connectors -->
+            <line x1="200" y1="140" x2="200" y2="30" stroke="#2E5BFF" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+            <line x1="265" y1="175" x2="350" y2="115" stroke="#2E5BFF" stroke-opacity="0.3" stroke-dasharray="3 4"/>
+          </svg>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- bottom fade to white -->
+  <div class="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-b from-transparent to-white pointer-events-none"></div>
+</section>
+
+<!-- ========== TRUST STRIP ========== -->
+<section class="relative bg-white border-y border-slate-200/70">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-8">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-y-6 gap-x-8 items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-brand-50 text-brand-600 grid place-items-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-ink">Ética y excelencia</div>
+          <div class="text-xs text-slate-500">Estándares profesionales</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-brand-50 text-brand-600 grid place-items-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-5a4 4 0 11-8 0 4 4 0 018 0zm6 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-ink">Equipo multidisciplinario</div>
+          <div class="text-xs text-slate-500">En permanente actualización</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-brand-50 text-brand-600 grid place-items-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-ink">25+ años</div>
+          <div class="text-xs text-slate-500">Tradición e innovación</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-brand-50 text-brand-600 grid place-items-center">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        </div>
+        <div>
+          <div class="font-semibold text-sm text-ink">Valencia · Venezuela</div>
+          <div class="text-xs text-slate-500">Cobertura nacional</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICIOS ========== -->
+<section id="servicios" class="relative bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="max-w-2xl reveal">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-600 uppercase">
+        <span class="w-6 h-px bg-brand-600"></span> Servicios
+      </div>
+      <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink mt-4 leading-tight">
+        Soluciones integrales para gestionar y desarrollar el talento.
+      </h2>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+        Diseñamos cada intervención a partir de la realidad de su organización: cultura, estructura, procesos y personas. Sin recetas genéricas.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 mt-14">
+      <!-- Card 1 -->
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Reclutamiento y Selección</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Identificamos y atraemos perfiles que alinean talento, cultura y estrategia. Procesos rigurosos con evaluación por competencias.</p>
+      </article>
+
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0v6m-7-3l7 3 7-3"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Formación y Desarrollo</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Programas formativos, talleres y liderazgo orientado a resultados. Aprendizaje aplicable, medible y sostenible en el tiempo.</p>
+      </article>
+
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.657-1.79 3-4 3s-4-1.343-4-3 1.79-3 4-3 4 1.343 4 3zm12-3c0 1.657-1.79 3-4 3s-4-1.343-4-3 1.79-3 4-3 4 1.343 4 3z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Evaluación de Desempeño</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Modelos de medición que combinan resultados humanos con indicadores de gestión. Feedback estructurado y planes de mejora.</p>
+      </article>
+
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h10M4 18h10"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Diseño Organizacional</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Definición estratégica de estructuras, cargos y procesos. Valoración de cargos y modelos de compensación coherentes.</p>
+      </article>
+
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Seguridad y Salud Laboral</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Asesoría, diagnóstico y entrenamiento para construir ambientes de trabajo seguros y conformes con la normativa vigente.</p>
+      </article>
+
+      <article class="card group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand-500 hover:shadow-soft reveal">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center mb-5 group-hover:bg-brand-500 group-hover:text-white transition">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-display text-xl font-bold text-ink">Asesoría y Coaching</h3>
+        <p class="mt-2 text-slate-600 leading-relaxed">Acompañamiento estratégico para líderes y equipos de alto impacto. Sesiones individuales y de equipo orientadas a resultados.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROCESO ========== -->
+<section id="proceso" class="relative bg-ink text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-50">
+    <div class="grid-overlay"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-4 reveal">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-500 uppercase">
+          <span class="w-6 h-px bg-brand-500"></span> Cómo trabajamos
+        </div>
+        <h2 class="font-display text-3xl lg:text-5xl font-extrabold mt-4 leading-tight">
+          Un método probado en 25 años de práctica.
+        </h2>
+        <p class="mt-5 text-slate-300 leading-relaxed">
+          Cada proyecto comienza por entender el negocio. A partir de allí construimos —junto a su equipo— una hoja de ruta clara, medible y sostenible.
+        </p>
+      </div>
+
+      <div class="lg:col-span-8">
+        <ol class="space-y-px">
+          <li class="reveal border-t border-white/10 py-6 grid grid-cols-12 gap-4 hover:bg-white/[0.03] transition rounded-lg px-4 -mx-4">
+            <div class="col-span-2 lg:col-span-1 font-display text-2xl font-bold text-brand-500">01</div>
+            <div class="col-span-10 lg:col-span-11">
+              <h3 class="font-display text-xl font-bold">Diagnóstico</h3>
+              <p class="text-slate-300 mt-1.5 leading-relaxed">Escucha activa, levantamiento de información, análisis de cultura, estructura y procesos. Entendemos antes de proponer.</p>
+            </div>
+          </li>
+          <li class="reveal border-t border-white/10 py-6 grid grid-cols-12 gap-4 hover:bg-white/[0.03] transition rounded-lg px-4 -mx-4">
+            <div class="col-span-2 lg:col-span-1 font-display text-2xl font-bold text-brand-500">02</div>
+            <div class="col-span-10 lg:col-span-11">
+              <h3 class="font-display text-xl font-bold">Diseño de la solución</h3>
+              <p class="text-slate-300 mt-1.5 leading-relaxed">Propuesta técnica a la medida, validada con los stakeholders. Definimos alcance, entregables, métricas y cronograma.</p>
+            </div>
+          </li>
+          <li class="reveal border-t border-white/10 py-6 grid grid-cols-12 gap-4 hover:bg-white/[0.03] transition rounded-lg px-4 -mx-4">
+            <div class="col-span-2 lg:col-span-1 font-display text-2xl font-bold text-brand-500">03</div>
+            <div class="col-span-10 lg:col-span-11">
+              <h3 class="font-display text-xl font-bold">Implementación</h3>
+              <p class="text-slate-300 mt-1.5 leading-relaxed">Ejecución en campo con su gente. Transferimos conocimiento y dejamos capacidad instalada en la organización.</p>
+            </div>
+          </li>
+          <li class="reveal border-t border-b border-white/10 py-6 grid grid-cols-12 gap-4 hover:bg-white/[0.03] transition rounded-lg px-4 -mx-4">
+            <div class="col-span-2 lg:col-span-1 font-display text-2xl font-bold text-brand-500">04</div>
+            <div class="col-span-10 lg:col-span-11">
+              <h3 class="font-display text-xl font-bold">Acompañamiento y mejora</h3>
+              <p class="text-slate-300 mt-1.5 leading-relaxed">Seguimiento post-implementación, revisión de indicadores y ajustes. La sostenibilidad es parte del entregable.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NOSOTROS ========== -->
+<section id="nosotros" class="bg-slate-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="grid lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-5 reveal">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-600 uppercase">
+          <span class="w-6 h-px bg-brand-600"></span> Quiénes somos
+        </div>
+        <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink mt-4 leading-tight">
+          Aliados estratégicos del talento humano.
+        </h2>
+        <p class="mt-6 text-lg text-slate-600 leading-relaxed">
+          Con más de 25 años de experiencia, somos un equipo multidisciplinario en permanente actualización. Nos caracteriza la ética, la excelencia y el profesionalismo, integrando tradición e innovación con el respaldo de la tecnología.
+        </p>
+        <p class="mt-4 text-lg text-slate-600 leading-relaxed">
+          Nuestra misión es transformar la experiencia en soluciones de consultoría que generen valor sostenible para nuestros clientes.
+        </p>
+
+        <div class="grid grid-cols-2 gap-6 mt-10 max-w-md">
+          <div class="border-l-2 border-brand-500 pl-4">
+            <div class="font-display text-3xl font-bold text-ink">25+</div>
+            <div class="text-sm text-slate-500 mt-1">años en el mercado</div>
+          </div>
+          <div class="border-l-2 border-brand-500 pl-4">
+            <div class="font-display text-3xl font-bold text-ink">B2B</div>
+            <div class="text-sm text-slate-500 mt-1">empresas privadas y públicas</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 grid sm:grid-cols-1 gap-4">
+        <article class="reveal rounded-2xl bg-white border border-slate-200 p-7 hover:shadow-soft transition">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-bold text-ink">Visión</h3>
+              <p class="text-slate-600 mt-1.5 leading-relaxed">Ser líderes en la transformación de organizaciones, potenciando el talento humano a través de soluciones innovadoras que promuevan inclusión, colaboración y sostenibilidad.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="reveal rounded-2xl bg-white border border-slate-200 p-7 hover:shadow-soft transition">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-bold text-ink">Misión</h3>
+              <p class="text-slate-600 mt-1.5 leading-relaxed">Ser el aliado estratégico de las organizaciones en la gestión de su talento, transformando el potencial de las personas en resultados empresariales con soluciones innovadoras y personalizadas.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="reveal rounded-2xl bg-white border border-slate-200 p-7 hover:shadow-soft transition">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-600 grid place-items-center flex-shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <div>
+              <h3 class="font-display text-lg font-bold text-ink">Valores</h3>
+              <p class="text-slate-600 mt-1.5 leading-relaxed">Ética, innovación y excelencia. Impulsamos entornos inclusivos y sostenibles, con equidad y empatía como base para que personas y empresas alcancen su máximo potencial.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CASOS DE ÉXITO ========== -->
+<section id="casos" class="bg-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 reveal">
+      <div class="max-w-2xl">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-600 uppercase">
+          <span class="w-6 h-px bg-brand-600"></span> Casos de éxito
+        </div>
+        <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink mt-4 leading-tight">
+          Resultados que construimos junto a nuestros clientes.
+        </h2>
+      </div>
+      <p class="text-slate-600 max-w-md leading-relaxed">
+        Cada proyecto es la construcción conjunta de soluciones que fortalecen cultura, procesos y resultados empresariales.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-14">
+      <!-- Caso 1 -->
+      <article class="reveal group relative rounded-2xl overflow-hidden bg-ink text-white">
+        <div class="absolute inset-0 opacity-30 grid-overlay"></div>
+        <div class="relative p-8 lg:p-10">
+          <div class="flex items-center justify-between text-xs font-semibold tracking-widest text-brand-500 uppercase">
+            <span>Caso 01 · Manufactura</span>
+            <span class="text-slate-400">Reclutamiento estratégico</span>
+          </div>
+          <h3 class="font-display text-2xl lg:text-3xl font-bold mt-4">Corporación Piter</h3>
+          <p class="mt-3 text-slate-300 leading-relaxed">
+            Selección de perfiles clave asegurando alineación cultural y competencias estratégicas requeridas. Reducción del tiempo de cobertura de vacantes críticas con candidatos validados por competencias.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/10 border border-white/10">Búsqueda directa</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/10 border border-white/10">Evaluación por competencias</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/10 border border-white/10">Onboarding</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Caso 2 -->
+      <article class="reveal group relative rounded-2xl overflow-hidden bg-gradient-to-br from-brand-600 to-brand-700 text-white">
+        <div class="absolute inset-0 opacity-30 grid-overlay"></div>
+        <div class="relative p-8 lg:p-10">
+          <div class="flex items-center justify-between text-xs font-semibold tracking-widest text-white/80 uppercase">
+            <span>Caso 02 · Telecomunicaciones</span>
+            <span class="text-white/70">Diseño organizacional</span>
+          </div>
+          <h3 class="font-display text-2xl lg:text-3xl font-bold mt-4">Rediseño de Dirección de Talento Humano</h3>
+          <p class="mt-3 text-white/90 leading-relaxed">
+            Rediseño integral de la Dirección de Talento Humano y modelo de valoración de cargos a nivel corporativo en una empresa del sector telecomunicaciones, alineando estructura, roles y compensación.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="text-xs px-3 py-1 rounded-full bg-white/15 border border-white/20">Estructura</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/15 border border-white/20">Valoración de cargos</span>
+            <span class="text-xs px-3 py-1 rounded-full bg-white/15 border border-white/20">Compensación</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- CTA invite to be next case -->
+    <div class="reveal mt-10 p-8 lg:p-10 rounded-2xl border border-dashed border-slate-300 bg-slate-50 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+      <div>
+        <h3 class="font-display text-2xl font-bold text-ink">¿El próximo caso es el suyo?</h3>
+        <p class="text-slate-600 mt-2 max-w-xl">Conversemos sobre los retos de talento humano de su organización. Sin compromiso.</p>
+      </div>
+      <a href="#contacto" class="btn btn-dark">
+        Agendar conversación
+        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== RECURSOS / BLOG ========== -->
+<section id="recursos" class="bg-slate-50">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="max-w-2xl reveal">
+      <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-600 uppercase">
+        <span class="w-6 h-px bg-brand-600"></span> Recursos
+      </div>
+      <h2 class="font-display text-3xl lg:text-5xl font-extrabold text-ink mt-4 leading-tight">
+        Conocimiento aplicado para líderes de talento.
+      </h2>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed">
+        Compartimos tendencias, marcos de trabajo y buenas prácticas que utilizamos en proyectos reales. Descargue los artículos en PDF.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 mt-14">
+      <article class="reveal card rounded-2xl bg-white border border-slate-200 p-6 flex flex-col hover:border-brand-500 hover:shadow-soft">
+        <div class="text-xs font-semibold tracking-widest text-brand-600 uppercase">Artículo</div>
+        <h3 class="font-display text-lg font-bold text-ink mt-3 leading-snug">De las Relaciones Industriales al Talento Humano</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">La evolución del área hacia la gestión integral del talento.</p>
+        <a href="assets/pdf/de-las-relaciones-industriales-al-talento-humano.pdf" download class="mt-5 link-underline text-sm font-semibold text-brand-600">
+          Descargar PDF
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+        </a>
+      </article>
+
+      <article class="reveal card rounded-2xl bg-white border border-slate-200 p-6 flex flex-col hover:border-brand-500 hover:shadow-soft">
+        <div class="text-xs font-semibold tracking-widest text-brand-600 uppercase">Artículo</div>
+        <h3 class="font-display text-lg font-bold text-ink mt-3 leading-snug">Atraer y retener talento en alta rotación</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">Estrategias prácticas para fidelizar a su equipo.</p>
+        <a href="assets/pdf/atraer-y-retener-talento-en-alta-rotacion.pdf" download class="mt-5 link-underline text-sm font-semibold text-brand-600">
+          Descargar PDF
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+        </a>
+      </article>
+
+      <article class="reveal card rounded-2xl bg-white border border-slate-200 p-6 flex flex-col hover:border-brand-500 hover:shadow-soft">
+        <div class="text-xs font-semibold tracking-widest text-brand-600 uppercase">Artículo</div>
+        <h3 class="font-display text-lg font-bold text-ink mt-3 leading-snug">Talento como clave del éxito organizacional</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">Cómo la gestión estratégica del talento impulsa productividad e innovación.</p>
+        <a href="assets/pdf/gestion-del-talento-exito-organizacional.pdf" download class="mt-5 link-underline text-sm font-semibold text-brand-600">
+          Descargar PDF
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+        </a>
+      </article>
+
+      <article class="reveal card rounded-2xl bg-white border border-slate-200 p-6 flex flex-col hover:border-brand-500 hover:shadow-soft">
+        <div class="text-xs font-semibold tracking-widest text-brand-600 uppercase">Artículo</div>
+        <h3 class="font-display text-lg font-bold text-ink mt-3 leading-snug">Tendencias de RR. HH. para 2025</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed flex-1">Las claves que marcarán el futuro de la gestión humana.</p>
+        <a href="assets/pdf/tendencias-recursos-humanos-2025.pdf" download class="mt-5 link-underline text-sm font-semibold text-brand-600">
+          Descargar PDF
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACTO ========== -->
+<section id="contacto" class="relative bg-ink text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-50"><div class="grid-overlay"></div></div>
+  <div class="absolute -top-32 right-0 w-[700px] h-[700px] rounded-full bg-brand-500/20 blur-[140px] pointer-events-none"></div>
+
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 py-24 lg:py-32">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 reveal">
+        <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest text-brand-500 uppercase">
+          <span class="w-6 h-px bg-brand-500"></span> Contacto
+        </div>
+        <h2 class="font-display text-3xl lg:text-5xl font-extrabold mt-4 leading-tight">
+          ¿Listo para impulsar su talento humano?
+        </h2>
+        <p class="mt-5 text-lg text-slate-300 leading-relaxed">
+          Cuéntenos su reto. Le respondemos en menos de 24 horas hábiles con una primera lectura del problema y posibles caminos de solución.
+        </p>
+
+        <div class="mt-10 space-y-5">
+          <a href="mailto:info@sbc.com.ve" class="flex items-center gap-4 group">
+            <div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 grid place-items-center text-brand-500 group-hover:bg-brand-500 group-hover:text-white transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l9 6 9-6M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400 uppercase tracking-widest">Correo</div>
+              <div class="font-medium">info@sbc.com.ve</div>
+            </div>
+          </a>
+          <div class="flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 grid place-items-center text-brand-500">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400 uppercase tracking-widest">Ubicación</div>
+              <div class="font-medium">Valencia, Estado Carabobo · Venezuela</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-white/5 border border-white/10 grid place-items-center text-brand-500">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3M12 22a10 10 0 100-20 10 10 0 000 20z"/></svg>
+            </div>
+            <div>
+              <div class="text-xs text-slate-400 uppercase tracking-widest">Horario</div>
+              <div class="font-medium">Lunes a Viernes · 8:00 — 17:00</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 reveal">
+        <form action="/procesar_contacto.php" method="POST" class="bg-white rounded-2xl p-7 lg:p-10 text-slate-800 shadow-2xl">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label class="field-label" for="c-nombre">Nombre completo</label>
+              <input id="c-nombre" name="nombre" type="text" required class="field" placeholder="Su nombre" />
+            </div>
+            <div>
+              <label class="field-label" for="c-empresa">Empresa</label>
+              <input id="c-empresa" name="empresa" type="text" class="field" placeholder="Nombre de su empresa" />
+            </div>
+            <div>
+              <label class="field-label" for="c-email">Correo corporativo</label>
+              <input id="c-email" name="email" type="email" required class="field" placeholder="usted@empresa.com" />
+            </div>
+            <div>
+              <label class="field-label" for="c-telefono">Teléfono</label>
+              <input id="c-telefono" name="telefono" type="tel" class="field" placeholder="+58 ..." />
+            </div>
+            <div class="sm:col-span-2">
+              <label class="field-label" for="c-interes">¿En qué podemos ayudarle?</label>
+              <select id="c-interes" name="interes" class="field">
+                <option>Reclutamiento y Selección</option>
+                <option>Formación y Desarrollo</option>
+                <option>Evaluación de Desempeño</option>
+                <option>Diseño Organizacional</option>
+                <option>Seguridad y Salud Laboral</option>
+                <option>Asesoría y Coaching</option>
+                <option>Otro / No estoy seguro</option>
+              </select>
+            </div>
+            <div class="sm:col-span-2">
+              <label class="field-label" for="c-mensaje">Cuéntenos su necesidad</label>
+              <textarea id="c-mensaje" name="mensaje" rows="5" required class="field resize-none" placeholder="Contexto, retos, plazos…"></textarea>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p class="text-xs text-slate-500">Sus datos se tratan de forma confidencial y solo para responder a su solicitud.</p>
+            <button type="submit" class="btn btn-primary">
+              Enviar mensaje
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="bg-ink text-slate-300 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-5">
+      <div class="flex items-center">
+        <img src="assets/img/logo-lockup.png" alt="SBC Consultores" class="logo-mark" />
+      </div>
+      <p class="mt-5 text-sm leading-relaxed text-slate-400 max-w-md">
+        Firma de consultoría integral en gestión humana, desarrollo organizacional y seguridad laboral. Más de 25 años transformando organizaciones en Venezuela.
+      </p>
+    </div>
+
+    <div class="lg:col-span-2">
+      <div class="text-xs font-semibold tracking-widest text-white uppercase">Empresa</div>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="#nosotros" class="hover:text-white">Nosotros</a></li>
+        <li><a href="#proceso" class="hover:text-white">Proceso</a></li>
+        <li><a href="#casos" class="hover:text-white">Casos</a></li>
+        <li><a href="#recursos" class="hover:text-white">Recursos</a></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-2">
+      <div class="text-xs font-semibold tracking-widest text-white uppercase">Candidatos</div>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="registro.html" class="hover:text-white">Postularme</a></li>
+        <li><a href="vacantes.html" class="hover:text-white">Consulta de postulación</a></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-3">
+      <div class="text-xs font-semibold tracking-widest text-white uppercase">Contacto</div>
+      <ul class="mt-4 space-y-2.5 text-sm">
+        <li><a href="mailto:info@sbc.com.ve" class="hover:text-white">info@sbc.com.ve</a></li>
+        <li class="text-slate-400">Valencia, Carabobo · Venezuela</li>
+        <li class="text-slate-400">Lun — Vie · 8:00 — 17:00</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 lg:px-8 py-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-500">
+      <p>© <span data-year>2025</span> SBC Consultores Integrales. Todos los derechos reservados.</p>
+      <p>Sitio diseñado y desarrollado con atención al detalle.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
